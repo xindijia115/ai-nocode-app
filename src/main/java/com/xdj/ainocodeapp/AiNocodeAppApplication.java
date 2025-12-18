@@ -7,7 +7,7 @@ import org.springframework.context.annotation.EnableAspectJAutoProxy;
 
 @SpringBootApplication
 @EnableAspectJAutoProxy(exposeProxy = true)
-//@MapperScan("com.xdj.ainocodeapp.mapper")
+@MapperScan("com.xdj.ainocodeapp.mapper")
 public class AiNocodeAppApplication {
 
     public static void main(String[] args) {
